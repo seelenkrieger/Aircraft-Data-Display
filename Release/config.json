@@ -1,0 +1,10 @@
+{
+  "aircraft_json_path": "ICAO_Aircraft.json",
+  "annotations": {
+    "Wingspan": { "column": 1, "row": 3 },
+    "Length":   { "column": 2, "row": 3 },
+    "Height":   { "column": 0, "row": 0 },
+    "MTOW":     { "column": 3, "row": 3 }
+  }
+}
+
